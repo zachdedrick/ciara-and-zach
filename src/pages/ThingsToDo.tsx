@@ -10,6 +10,7 @@ import howthCouple from '../assets/photos/howth-couple.jpg'
 import carrickARedeCoast from '../assets/photos/carrick-a-rede-coast.jpg'
 import giantsCauseway from '../assets/photos/giants-causeway.jpg'
 import dunluceCastle from '../assets/photos/dunluce-castle.webp'
+import giantsCausewaySign from '../assets/photos/giants-causeway-sign.jpg'
 import kerryTown from '../assets/photos/kerry-town.jpg'
 import dingleHarbour from '../assets/photos/dingle-harbour.jpg'
 import dingleBabyLambSign from '../assets/photos/dingle-baby-lamb-sign.jpg'
@@ -109,7 +110,7 @@ export default function ThingsToDo() {
             </div>
 
             <div className="overflow-hidden rounded-lg border border-ivy-100">
-              <div className="grid grid-cols-3 gap-0.5">
+              <div className="grid grid-cols-2 gap-0.5 sm:grid-cols-4">
                 <div className="aspect-square">
                   <PhotoPlaceholder src={carrickARedeCoast} alt="The Antrim coast, Northern Ireland" />
                 </div>
@@ -118,6 +119,9 @@ export default function ThingsToDo() {
                 </div>
                 <div className="aspect-square">
                   <PhotoPlaceholder src={dunluceCastle} alt="Dunluce Castle, Co. Antrim" />
+                </div>
+                <div className="aspect-square">
+                  <PhotoPlaceholder src={giantsCausewaySign} alt="Ciara and her sisters at the Giant's Causeway" />
                 </div>
               </div>
               <div className="flex items-start gap-3 p-5">
