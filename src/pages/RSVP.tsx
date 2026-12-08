@@ -33,10 +33,17 @@ const NAME_NOT_FOUND_MESSAGE = 'Sorry, could not find that name. Please try agai
 // Results are deduped by party -- if a search matches more than one guest
 // in the same party, or both a guest and that party's household name,
 // they collapse into a single choice rather than showing duplicates.
+// Phones often auto-convert a typed straight apostrophe into a curly one
+// (iOS "smart punctuation"), which wouldn't match names stored with a
+// plain apostrophe -- normalize both quote styles to a plain ' first.
+function normalizeApostrophes(value: string) {
+  return value.replace(/[‘’ʼ`´]/g, "'")
+}
+
 async function searchGuests(query: string) {
   if (!supabase) return { guests: [] as Guest[], error: null as string | null }
 
-  const trimmed = `%${query.trim()}%`
+  const trimmed = `%${normalizeApostrophes(query.trim())}%`
   const [guestResult, partyResult] = await Promise.all([
     supabase.from('guests').select('id, party_id, full_name, invited_to_rehearsal_dinner').ilike('full_name', trimmed),
     supabase.from('parties').select('id, household_name').ilike('household_name', trimmed),
