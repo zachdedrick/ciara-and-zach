@@ -110,6 +110,16 @@ export function TrainIcon({ className = 'h-5 w-5' }: IconProps) {
   )
 }
 
+export function UtensilsIcon({ className = 'h-5 w-5' }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className={className} aria-hidden="true">
+      <path d="M7 3v7a2 2 0 0 0 2 2v9" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M7 3v7M10 3v7" strokeLinecap="round" />
+      <path d="M17 3c-1.5 1.5-1.5 6-1.5 7.5a1.5 1.5 0 0 0 1.5 1.5V21" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
 export function ExternalLinkIcon({ className = 'h-4 w-4' }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className={className} aria-hidden="true">

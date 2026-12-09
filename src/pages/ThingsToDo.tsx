@@ -4,7 +4,7 @@ import PageHeader from '../components/PageHeader'
 import PhotoPlaceholder from '../components/PhotoPlaceholder'
 import SlideCarousel from '../components/SlideCarousel'
 import IrelandMap from '../components/IrelandMap'
-import { BusIcon, CarIcon, GolfIcon, TrainIcon } from '../components/icons'
+import { BusIcon, CarIcon, GolfIcon, TrainIcon, UtensilsIcon } from '../components/icons'
 import cliffsOfMoher from '../assets/photos/cliffs-of-moher.jpg'
 import howthCouple from '../assets/photos/howth-couple.jpg'
 import carrickARedeCoast from '../assets/photos/carrick-a-rede-coast.jpg'
@@ -31,6 +31,10 @@ const GOLF_COURSES = [
   { src: golfClockTowerGroup, alt: 'The lads at Lahinch Golf Club', objectPosition: '50% 35%' },
   { src: golfTripCliffsGroup, alt: 'The lads on the Co. Clare coast' },
 ]
+
+const DUBLIN_DINNER = ['Chez Max', 'Café en Seine', 'Dunne & Crescenzi', 'Caffe Di Napoli', 'Ivy Dublin', 'Ivy Asia']
+
+const DUBLIN_LUNCH = ['Madeline Café at Alliance Française', 'Tang', 'Fallon & Byrne']
 
 const WEST_COAST = [
   {
@@ -104,6 +108,33 @@ export default function ThingsToDo() {
                       Walk the Howth Cliff Walk, enjoy some fish and chips on the pier and end the day with a pint
                       before heading back into Dublin.
                     </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-lg border border-ivy-100 p-5">
+              <div className="flex items-start gap-3">
+                <UtensilsIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" />
+                <div className="w-full">
+                  <h3 className="font-display text-lg text-ivy-800">Recommended Dublin Restaurants</h3>
+                  <div className="mt-3 grid gap-4 sm:grid-cols-2">
+                    <div>
+                      <p className="text-sm uppercase tracking-wide text-gold-600">Dinner</p>
+                      <ul className="mt-1 space-y-1 text-ivy-700">
+                        {DUBLIN_DINNER.map((name) => (
+                          <li key={name}>{name}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="text-sm uppercase tracking-wide text-gold-600">Lunch</p>
+                      <ul className="mt-1 space-y-1 text-ivy-700">
+                        {DUBLIN_LUNCH.map((name) => (
+                          <li key={name}>{name}</li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </div>
