@@ -78,7 +78,7 @@ export default function ThingsToDo() {
 
       <div className="mx-auto max-w-5xl px-4 py-16 space-y-16">
         <Reveal className="flex justify-center">
-          <IrelandMap className="w-full max-w-xs" />
+          <IrelandMap className="w-full max-w-xs sm:max-w-sm" />
         </Reveal>
 
         <Reveal as="section">
