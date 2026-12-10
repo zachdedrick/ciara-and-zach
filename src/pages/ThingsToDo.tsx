@@ -7,6 +7,7 @@ import IrelandMap from '../components/IrelandMap'
 import { BusIcon, CarIcon, GolfIcon, MapPinIcon, TrainIcon, UtensilsIcon } from '../components/icons'
 import cliffsOfMoher from '../assets/photos/cliffs-of-moher.jpg'
 import howthCouple from '../assets/photos/howth-couple.jpg'
+import newgrange from '../assets/photos/newgrange.jpg'
 import carrickARedeCoast from '../assets/photos/carrick-a-rede-coast.jpg'
 import giantsCauseway from '../assets/photos/giants-causeway.jpg'
 import dunluceCastle from '../assets/photos/dunluce-castle.webp'
@@ -259,14 +260,19 @@ export default function ThingsToDo() {
             </div>
           </div>
 
-          <div className="mx-auto mt-4 max-w-2xl rounded-lg border border-ivy-100 p-5">
-            <div className="flex items-start gap-3">
-              <MapPinIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" />
-              <p className="text-ivy-700">
-                Stop at Newgrange on the way up to Glaslough &mdash; a 5,000-year-old tomb older than the Pyramids
-                and Stonehenge. Book tickets in advance for the tour, it&rsquo;s about halfway between Dublin and
-                Glaslough and well worth the detour if you have the time!
-              </p>
+          <div className="mx-auto mt-4 max-w-2xl overflow-hidden rounded-lg border border-ivy-100">
+            <div className="grid items-center sm:grid-cols-[160px_1fr]">
+              <div className="aspect-[4/3] sm:aspect-square">
+                <PhotoPlaceholder src={newgrange} alt="Newgrange, Co. Meath" />
+              </div>
+              <div className="flex items-start gap-3 p-5">
+                <MapPinIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" />
+                <p className="text-ivy-700">
+                  Stop at Newgrange on the way up to Glaslough &mdash; a 5,000-year-old tomb older than the Pyramids
+                  and Stonehenge. Book tickets in advance for the tour, it&rsquo;s about halfway between Dublin and
+                  Glaslough and well worth the detour if you have the time!
+                </p>
+              </div>
             </div>
           </div>
         </Reveal>
