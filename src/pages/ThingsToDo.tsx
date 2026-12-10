@@ -4,7 +4,7 @@ import PageHeader from '../components/PageHeader'
 import PhotoPlaceholder from '../components/PhotoPlaceholder'
 import SlideCarousel from '../components/SlideCarousel'
 import IrelandMap from '../components/IrelandMap'
-import { BusIcon, CarIcon, GolfIcon, TrainIcon, UtensilsIcon } from '../components/icons'
+import { BusIcon, CarIcon, GolfIcon, MapPinIcon, TrainIcon, UtensilsIcon } from '../components/icons'
 import cliffsOfMoher from '../assets/photos/cliffs-of-moher.jpg'
 import howthCouple from '../assets/photos/howth-couple.jpg'
 import carrickARedeCoast from '../assets/photos/carrick-a-rede-coast.jpg'
@@ -256,6 +256,17 @@ export default function ThingsToDo() {
                 <CarIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" />
                 <p className="text-ivy-700">It&rsquo;s about a 1.5&ndash;2 hour drive from Dublin, mostly via the N2.</p>
               </div>
+            </div>
+          </div>
+
+          <div className="mx-auto mt-4 max-w-2xl rounded-lg border border-ivy-100 p-5">
+            <div className="flex items-start gap-3">
+              <MapPinIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" />
+              <p className="text-ivy-700">
+                Stop at Newgrange on the way up to Glaslough &mdash; a 5,000-year-old tomb older than the Pyramids
+                and Stonehenge. Book tickets in advance for the tour, it&rsquo;s about halfway between Dublin and
+                Glaslough and well worth the detour if you have the time!
+              </p>
             </div>
           </div>
         </Reveal>
