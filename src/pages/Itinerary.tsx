@@ -120,7 +120,7 @@ export default function Itinerary() {
                 >
                   Nuremore Estate
                 </a>{' '}
-                (about 30 min from the Glyde Inn, on the way to Castle Leslie)
+                (about 25 min from the Glyde Inn, on the way to Castle Leslie)
               </li>
             </ul>
             <p>
