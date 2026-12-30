@@ -206,7 +206,7 @@ export default function Itinerary() {
           </h2>
           <p className="text-center text-ivy-700">
             The Lodge will offer breakfast the next day in Snaffles for those staying on the Estate, and most
-            hotels/B&amp;Bs in the area also include breakfast. More details to come!!
+            hotels/B&amp;Bs in the area also include breakfast.
           </p>
         </Reveal>
       </div>
