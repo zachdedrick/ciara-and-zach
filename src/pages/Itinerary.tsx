@@ -89,9 +89,39 @@ export default function Itinerary() {
                 </a>{' '}
                 (Dundalk, about 15 min north of the Glyde Inn)
               </li>
-              <li>Gateway Hotel (Dundalk, about 15 min north of the Glyde Inn)</li>
-              <li>Ballymascanlon Resort (about 20 min north of the Glyde Inn)</li>
-              <li>Carlingford Four Seasons (about 40 min north of the Glyde Inn)</li>
+              <li>
+                <a
+                  href="https://www.gatewayhotel.ie"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline hover:text-gold-600"
+                >
+                  Gateway Hotel
+                </a>{' '}
+                (Dundalk, about 15 min north of the Glyde Inn)
+              </li>
+              <li>
+                <a
+                  href="https://www.ballymascanlon.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline hover:text-gold-600"
+                >
+                  Ballymascanlon Resort
+                </a>{' '}
+                (about 20 min north of the Glyde Inn)
+              </li>
+              <li>
+                <a
+                  href="https://www.nuremore.estate"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline hover:text-gold-600"
+                >
+                  Nuremore Estate
+                </a>{' '}
+                (about 30 min from the Glyde Inn, on the way to Castle Leslie)
+              </li>
             </ul>
             <p>
               For those staying at Castle Leslie Estate or in the Glaslough area on Thursday night, we will arrange
