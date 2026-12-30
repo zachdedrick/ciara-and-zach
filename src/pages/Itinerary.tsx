@@ -18,6 +18,7 @@ function EventCard({
   children,
   visual,
   imageSide = 'left',
+  layout = 'grid',
 }: {
   time: string
   title: string
@@ -25,28 +26,48 @@ function EventCard({
   children: ReactNode
   visual: ReactNode
   imageSide?: 'left' | 'right'
+  layout?: 'grid' | 'float'
 }) {
+  const textBlock = (
+    <>
+      <p className="text-sm uppercase tracking-[0.2em] text-gold-600">{time}</p>
+      <h3 className="font-display mt-1 text-2xl text-ivy-800">{title}</h3>
+      {address && (
+        <a
+          href={mapsUrl(address)}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-1 flex items-center gap-1.5 text-sm text-ivy-700 hover:text-gold-600"
+        >
+          <MapPinIcon className="h-4 w-4 shrink-0" />
+          {address}
+        </a>
+      )}
+      <div className="mt-3 space-y-2 text-ivy-700">{children}</div>
+    </>
+  )
+
+  if (layout === 'float') {
+    return (
+      <div className="flow-root">
+        <div
+          className={`mb-4 aspect-[4/3] overflow-hidden rounded-lg shadow-md sm:w-1/2 ${
+            imageSide === 'right' ? 'sm:float-right sm:ml-6' : 'sm:float-left sm:mr-6'
+          }`}
+        >
+          {visual}
+        </div>
+        {textBlock}
+      </div>
+    )
+  }
+
   return (
     <div className="grid items-center gap-6 sm:grid-cols-2">
       <div className={`aspect-[4/3] overflow-hidden rounded-lg shadow-md ${imageSide === 'right' ? 'sm:order-2' : ''}`}>
         {visual}
       </div>
-      <div>
-        <p className="text-sm uppercase tracking-[0.2em] text-gold-600">{time}</p>
-        <h3 className="font-display mt-1 text-2xl text-ivy-800">{title}</h3>
-        {address && (
-          <a
-            href={mapsUrl(address)}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-1 flex items-center gap-1.5 text-sm text-ivy-700 hover:text-gold-600"
-          >
-            <MapPinIcon className="h-4 w-4 shrink-0" />
-            {address}
-          </a>
-        )}
-        <div className="mt-3 space-y-2 text-ivy-700">{children}</div>
-      </div>
+      <div>{textBlock}</div>
     </div>
   )
 }
@@ -68,6 +89,7 @@ export default function Itinerary() {
             address="Glyde Inn, Annagassan"
             visual={<img src={glydeInnAnnagassan} alt="Glyde Inn, Annagassan" className="h-full w-full object-cover" />}
             imageSide="right"
+            layout="float"
           >
             <p>
               For anyone who happens to be in the area on Thursday evening, come join us for drinks and light bites at the
