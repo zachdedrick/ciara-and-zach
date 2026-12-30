@@ -74,16 +74,19 @@ export default function Itinerary() {
               Glyde Inn, about 40 minutes north of Dublin airport.
             </p>
             <p>
+              There are multiple hotels and B&amp;Bs in the area if looking for somewhere to stay on Thursday night
+              before heading up to Glaslough on Friday! We&rsquo;d recommend{' '}
               <a
                 href="https://www.fairwayshotel.ie"
                 target="_blank"
                 rel="noreferrer"
                 className="underline hover:text-gold-600"
               >
-                The Fairways
-              </a>{' '}
-              in Dundalk is about a 15 minute drive north if looking for somewhere to stay for the night before
-              making your way to Glaslough on Friday!
+                The Fairways Hotel
+              </a>
+              , Gateway Hotel (both in Dundalk, about 15 min north of the Glyde Inn), or Ballymascanlon Resort (20
+              min) and Carlingford Four Seasons (about 40 min north of the Glyde Inn). For those staying at Castle
+              Leslie Estate or in the Glaslough area on Thursday night, we will arrange transportation.
             </p>
           </EventCard>
         </Reveal>
