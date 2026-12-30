@@ -75,18 +75,27 @@ export default function Itinerary() {
             </p>
             <p>
               There are multiple hotels and B&amp;Bs in the area if looking for somewhere to stay on Thursday night
-              before heading up to Glaslough on Friday! We&rsquo;d recommend{' '}
-              <a
-                href="https://www.fairwayshotel.ie"
-                target="_blank"
-                rel="noreferrer"
-                className="underline hover:text-gold-600"
-              >
-                The Fairways Hotel
-              </a>
-              , Gateway Hotel (both in Dundalk, about 15 min north of the Glyde Inn), or Ballymascanlon Resort (20
-              min) and Carlingford Four Seasons (about 40 min north of the Glyde Inn). For those staying at Castle
-              Leslie Estate or in the Glaslough area on Thursday night, we will arrange transportation.
+              before heading up to Glaslough on Friday! We&rsquo;d recommend:
+            </p>
+            <ul className="list-disc space-y-1 pl-5">
+              <li>
+                <a
+                  href="https://www.fairwayshotel.ie"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline hover:text-gold-600"
+                >
+                  The Fairways Hotel
+                </a>{' '}
+                (Dundalk, about 15 min north of the Glyde Inn)
+              </li>
+              <li>Gateway Hotel (Dundalk, about 15 min north of the Glyde Inn)</li>
+              <li>Ballymascanlon Resort (about 20 min north of the Glyde Inn)</li>
+              <li>Carlingford Four Seasons (about 40 min north of the Glyde Inn)</li>
+            </ul>
+            <p>
+              For those staying at Castle Leslie Estate or in the Glaslough area on Thursday night, we will arrange
+              transportation.
             </p>
           </EventCard>
         </Reveal>
