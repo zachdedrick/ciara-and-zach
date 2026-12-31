@@ -1744,5 +1744,20 @@
         "invited_to_rehearsal_dinner": false
       }
     ]
+  },
+  {
+    "id": "be243b7c-6736-4e32-8142-38456b5490c6",
+    "guests": [
+      {
+        "id": "c83172c7-7ae6-4810-ac03-65cf78b93e10",
+        "full_name": "Bob Duran",
+        "invited_to_rehearsal_dinner": false
+      },
+      {
+        "id": "a9438212-727d-4bbb-8fc4-4c47c377dc63",
+        "full_name": "Linda Duran",
+        "invited_to_rehearsal_dinner": false
+      }
+    ]
   }
 ]
